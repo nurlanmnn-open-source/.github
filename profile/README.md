@@ -1,4 +1,4 @@
-# 🛫 Away games
+# 🌍 Joint missions
 
 This is where I ([@nurlanmnn](https://github.com/nurlanmnn)) keep the forks behind my open-source pull requests. Each repo here is a fork of a project I've sent a fix to, mostly AI and developer tools.
 
@@ -13,4 +13,4 @@ This is where I ([@nurlanmnn](https://github.com/nurlanmnn)) keep the forks behi
 - Make a small, focused fix with a test that fails without it
 - Keep following up on review comments until it merges
 
-Home court: [github.com/nurlanmnn](https://github.com/nurlanmnn) · [Portfolio](https://nurlanmammadli.vercel.app/)
+Home base: [github.com/nurlanmnn](https://github.com/nurlanmnn) · [Portfolio](https://nurlanmammadli.vercel.app/)
